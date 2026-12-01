@@ -107,11 +107,8 @@ gr.close_all()
 
 ## OUTPUT
 
-<img width="1123" height="912" alt="image" src="https://github.com/user-attachments/assets/692a08c2-48f3-4bac-adf1-351085849937" />
+<img width="1682" height="985" alt="image" src="https://github.com/user-attachments/assets/762d1d1e-c38b-4c0c-91ef-478a40d1a812" />
 
-<img width="1110" height="941" alt="image" src="https://github.com/user-attachments/assets/35f2339e-2e89-4fa0-96a7-6e0f96104718" />
-
-<img width="1112" height="945" alt="image" src="https://github.com/user-attachments/assets/9a288b09-72b3-4f30-a4ba-3613f06db935" />
 
 ## RESULT
 
